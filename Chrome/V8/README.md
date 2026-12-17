@@ -1,4 +1,4 @@
-## Learning Resources
+## Resources
 
 1. Published by [@seal9055](https://x.com/seal9055)
     - [Browser architecture](https://seal9055.com/blog/browser/browser_architecture)
