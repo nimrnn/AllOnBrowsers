@@ -1,0 +1,14 @@
+## Learning Resources
+
+1. Published by [@seal9055](https://x.com/seal9055)
+    - [Browser architecture](https://seal9055.com/blog/browser/browser_architecture)
+    - [Ignition](https://seal9055.com/blog/browser/ignition)
+    - [Memory management](https://seal9055.com/blog/browser/memory_management)
+    - [Turbofan](https://seal9055.com/blog/browser/turbofan)
+    - [Exploitation](https://seal9055.com/blog/browser/exploitation)
+2. Published by [@jack_halon](https://x.com/jack_halon)
+    - [Part 1](https://jhalon.github.io/chrome-browser-exploitation-1/)
+    - [Part 2](https://jhalon.github.io/chrome-browser-exploitation-2/)
+    - [Part 3](https://jhalon.github.io/chrome-browser-exploitation-3/)
+  
+Massive appreciation to the researchers who went out of their way to publish these writeups to help beginners get into browser exploitation.
