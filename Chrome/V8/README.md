@@ -12,5 +12,6 @@
     - [Part 3](https://jhalon.github.io/chrome-browser-exploitation-3/)
     - [Building Chrome V8 on Windows](https://gist.github.com/jhalon/5cbaab99dccadbf8e783921358020159)
 3. [Indicium: V8 System Analyzer](https://v8.dev/blog/system-analyzer)
+4. [Varik Matevosyan's Getting Started With V8 Exploitation](https://varik.dev/blog/v8/getting-started-with-v8-exploitation)
   
 Massive appreciation to the researchers who went out of their way to publish these writeups to help beginners get into browser exploitation.
